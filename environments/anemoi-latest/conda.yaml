@@ -31,6 +31,7 @@ dependencies:
   - obstore  # anemoi-utils[s3] -> [remote] (datasets)
   - termcolor  # anemoi-utils[text] (inference)
   - wcwidth  # anemoi-utils[text] (inference); also pulled in by mlflow (via skops -> prettytable)
+#  - fasteners  # anemoi-datasets[create]; imported by `anemoi-datasets create/rename/...` (rest of [create] already pulled in); only warnings with anemoi-datasets command line tool
 
   # Training profiler (optional anemoi-training[profile] extra)
   - pandas>=1.3.2  # also pulled in by anemoi-transform (pandas<3), mlflow, xarray
@@ -53,7 +54,7 @@ dependencies:
   # Inference plotting (optional anemoi-inference[plotting] extra)
   - earthkit-plots<1 # on conda-pypi
   - matplotlib<3.11
-#  - eckitlib<2.3.0.28 # c++ library not on conda, not needed now because of not needing MIR
+#  - eckitlib<2.3.0.28 # c++ library not on conda, not needed now because of not needing MIR; now providing it through metview-batch
   - metview-batch # backend for MIR, eckit, Metview C++
   - metview-python # python interface for metview and its MIR, eckit
 
