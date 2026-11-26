@@ -21,6 +21,7 @@ dependencies:
   - cuda-version=12.9
   - pytorch=*=cuda*  # also pulled in by anemoi-training/-models/-graphs/-inference; listed to force a CUDA build
   - flash-attn  # replaces the custom pip flash-attn wheel
+#  - intel-cmplr-lib-rt  # libimf/libsvml/libirng/libintlc: triton builds its launcher with $CC (icc-2021.10, set by ngmo utils compiler.sh), alternative is to overwrite with `envrun env CC=gcc`
 
   # Compulsory deps missing from the conda recipes (pip extras are dropped by conda)
   - jinja2>=3.1  # anemoi-models[migrations] (required by anemoi-training); also pulled in by pytorch_geometric, earthkit-data
