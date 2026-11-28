@@ -5,16 +5,16 @@ channels:
 dependencies:
   - python=3.12.*
 
-  # Anemoi packages (latest releases on conda-forge as of 2026-11-26).
+  # Anemoi packages (latest releases on conda-forge as of 2026-11-28).
   # Their conda-forge recipes already pull in all compulsory pyproject.toml
   # dependencies, except the pip "extras" and pyodc listed further below.
   # Only training and inference are top-level; the others are listed to pin minimum versions.
-  - anemoi-training>=0.18.0
-  - anemoi-inference>=0.14.2
+  - anemoi-training>=0.18.1
+  - anemoi-inference>=0.14.3
 #  - anemoi-datasets>=0.5.51  # also pulled in by anemoi-training
 #  - anemoi-transform>=0.5.2  # also pulled in by anemoi-training, -inference, -datasets
-#  - anemoi-graphs>=0.9.9  # also pulled in by anemoi-training, -models
-#  - anemoi-models>=0.21.0  # also pulled in by anemoi-training
+#  - anemoi-graphs>=0.9.10  # also pulled in by anemoi-training, -models
+#  - anemoi-models>=0.21.1  # also pulled in by anemoi-training
 #  - anemoi-utils>=0.5.14  # also pulled in by all anemoi packages
 
   # GPU stack: CUDA 12.9 builds (Gadi GPU driver 580.x supports up to CUDA 13.0)
@@ -46,7 +46,7 @@ dependencies:
   - cartopy>=0.25
   - datashader>=0.17
   - distinctipy>=1
-  - matplotlib>=3.7.1
+  - matplotlib-base>=3.7.1
   - pyshtools>=4.13 # spectral diagnostics
 
   # Graph streched-grid (optional anemoi-graphs[healpix,hex,tri] extra)
